@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* This is where you define your custom colors from the image */
+@theme {
+  --color-petro-orange: #f57c00;
+  --color-petro-blue: #002147;
+}
