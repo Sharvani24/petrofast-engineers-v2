@@ -1,5 +1,5 @@
 import React from 'react';
-import { Factory, Microscope, Users } from 'lucide-react'; // Install using: npm install lucide-react
+import { Factory, Microscope, Users } from 'lucide-react'; 
 
 const EngineeringEdge = () => {
   const cards = [
@@ -26,7 +26,8 @@ const EngineeringEdge = () => {
         {/* Section Header */}
         <div className="text-center mb-16">
           <h2 className="text-[50px] font-bold text-[#001f3f] mb-2">Engineering Edge</h2>
-          <div className="w-25 h-2 bg-[#944A00] mx-auto"></div>
+          {/* Changed w-25 to w-24 as 25 is not a standard Tailwind spacing class */}
+          <div className="w-24 h-2 bg-[#944A00] mx-auto"></div>
         </div>
 
         {/* 3-Column Grid */}
@@ -34,7 +35,8 @@ const EngineeringEdge = () => {
           {cards.map((card, index) => (
             <div 
               key={index} 
-              className="bg-[#E1E3E4] p-35 rounded-xl shadow-sm hover:shadow-md transition-shadow duration-300"
+              // FIX: Replaced p-35 with responsive padding (p-8 on mobile, larger on desktop)
+              className="bg-[#E1E3E4] p-8 md:p-12 lg:p-16 rounded-xl shadow-sm hover:shadow-md transition-shadow duration-300"
             >
               {/* Icon Container */}
               <div className="bg-[#001f3f] w-12 h-12 rounded flex items-center justify-center mb-8">
