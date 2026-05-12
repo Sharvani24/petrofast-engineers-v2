@@ -14,18 +14,16 @@ const CertificationSection = () => {
       <div className="max-w-full mx-auto grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
         
         {/* Left Side: Content and Spec Boxes (Spans 7 columns) */}
-        <div className="md:col-span-7 space-y-10">
-          {/* Main Title */}
-          <h2 className="text-5xl font-extrabold leading-tight">
-            Uncompromising Standards & <br /> Global Certifications
+        <div className="md:col-span-7 space-y-10 flex flex-col items-center md:items-start text-center md:text-left">
+          {/* Main Title - Updated to "Certifications" and centered alignment match */}
+          <h2 className="text-5xl font-extrabold leading-tight w-full">
+            Certifications
           </h2>
           
-          {/* Description */}
+          {/* Description - Updated text to match image2 */}
           <p className="text-[#799DD6] leading-relaxed text-lg max-w-2xl font-medium">
-            Our facility is equipped with state-of-the-art testing equipment. 
-            We adhere strictly to ISO standards to ensure that every product 
-            leaving our plant can withstand extreme pressure and environmental 
-            conditions.
+            We adhere to internationally recognized quality standards and 
+            maintain strict compliance throughout our production process.
           </p>
 
           {/* Special Spec Boxes Grid */}

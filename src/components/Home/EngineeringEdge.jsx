@@ -6,17 +6,53 @@ const EngineeringEdge = () => {
     {
       title: "Manufacturing Facilities",
       icon: <Factory className="w-6 h-6 text-orange-600" />,
-      content: "We offer comprehensive in-house facilities including metal cutting, threading, drilling, bending, pressing, tapping, and welding to ensure timely delivery for our regional clients. Our manufacturing covers a wide range of fasteners conforming to IS, BS, DIN, ASTM, ASME, and ANSI standards, using carbon steel, stainless steel, and other specialized alloys."
+      content: (
+        <>
+          <div className="font-bold text-[#191C1D] mb-1">Advanced Manufacturing Infrastructure</div>
+          <p className="mb-4">Our modern manufacturing facility is equipped with advanced machinery and precision tools to produce industrial fasteners with consistent quality and accuracy.</p>
+          
+          <div className="font-bold text-[#001f3f] mb-1">Facility Features</div>
+          <ul className="list-disc pl-5 space-y-1">
+            <li>CNC Machines</li>
+            <li>Thread Rolling Machines</li>
+            <li>Heat Treatment Facility</li>
+            <li>Surface Finishing Unit</li>
+            <li>In-house Quality Inspection</li>
+          </ul>
+        </>
+      )
     },
     {
-      title: "Our Commitment",
+      title: "Quality Assurance",
       icon: <Microscope className="w-6 h-6 text-orange-600" />,
-      content: "Petrofast Engineers is an ISO 9001:2015 certified company committed to delivering quality products and excellent customer service. We maintain a robust quality assurance program that covers both procured materials and all items manufactured or processed in-house."
+      content: (
+        <>
+          <div className="font-bold text-[#191C1D] mb-1">Commitment to Quality</div>
+          <p className="mb-4">Quality is the foundation of our manufacturing process. Every fastener undergoes stringent quality checks to ensure superior performance, dimensional accuracy, and compliance with international standards.</p>
+          
+          <div className="font-bold text-[#001f3f] mb-1">Standards We Follow</div>
+          <p className="mb-4">• ASTM &nbsp; DIN &nbsp; ISO &nbsp; BS &nbsp; ANSI</p>
+          
+          <div className="font-bold text-[#001f3f] mb-1">Testing Facilities</div>
+          <ul className="list-disc pl-5 space-y-1">
+            <li>Hardness Testing</li>
+            <li>Tensile Strength Testing</li>
+            <li>Dimensional Inspection</li>
+            <li>Material Traceability</li>
+            <li>Coating & Finish Inspection</li>
+          </ul>
+        </>
+      )
     },
     {
       title: "Team Spirit & Ethics",
       icon: <Users className="w-6 h-6 text-orange-600" />,
-      content: "Petrofast Engineers promotes teamwork and ethical practices, ensuring continuous improvement and strong relationships with customers, suppliers, and employees. With a highly motivated team, we strive to provide a smooth and pleasant experience for all your fastener needs."
+      content: (
+        <>
+          <p className="mb-4">Petrofast Engineers promotes teamwork and ethical practices, ensuring continuous improvement and strong relationships with customers, suppliers, and employees.</p>
+          <p>With a highly motivated team, we strive to provide a smooth and pleasant experience for all your fastener needs.</p>
+        </>
+      )
     }
   ];
 
@@ -39,17 +75,18 @@ const EngineeringEdge = () => {
               className="bg-[#E1E3E4] p-8 md:p-12 lg:p-16 rounded-xl shadow-sm hover:shadow-md transition-shadow duration-300"
             >
               {/* Icon Container */}
-              <div className="bg-[#001f3f] w-12 h-12 rounded flex items-center justify-center mb-8">
+              <div className="bg-[#001f3f] w-12 h-12 rounded flex items-center justify-center mb-8 mx-auto">
                 {card.icon}
               </div>
               
-              <h3 className="text-[30px] font-bold text-[#001f3f] mb-6">
+              <h3 className="text-[30px] font-bold text-[#001f3f] mb-6 text-center">
                 {card.title}
               </h3>
               
-              <p className="text-slate-600 leading-relaxed text-[18px] font-medium">
+              {/* Replaced <p> wrapper with <div> to allow internal HTML structure */}
+              <div className="text-slate-600 leading-relaxed text-[18px] font-medium">
                 {card.content}
-              </p>
+              </div>
             </div>
           ))}
         </div>

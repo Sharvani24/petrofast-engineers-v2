@@ -13,10 +13,12 @@ const ContactForm = () => {
           
           <div>
             <h2 className="text-4xl md:text-5xl font-bold leading-tight mb-8">
-              Start Your Technical Consultation
+              Call to Action
             </h2>
             <p className="text-[#799DD6] text-[18px] leading-relaxed mb-12">
-              Looking for specific grades or custom dimensions? Our engineering team is ready to assist you with technical specifications and volume quotes. Fill out the form and we'll get back to you within 24 hours.
+              Looking for Reliable Industrial Fasteners? <br />
+              Partner with Petrofast Engineers for durable, precision-engineered fastening solutions tailored to your industrial requirements. <br />
+              Get in Touch Today for Competitive Pricing & Technical Support
             </p>
           </div>
 
@@ -71,15 +73,24 @@ const ContactForm = () => {
               />
             </div>
 
-            {/* Product Interest */}
+            {/* Email - Changed from Product Interest */}
             <div className="flex flex-col gap-2">
-              <label className="text-sm font-bold text-[#001f3f] uppercase tracking-wider">Product Interest</label>
-              <select className="w-full bg-slate-50 border border-slate-200 rounded-lg p-4 outline-none focus:ring-2 focus:ring-[#944A00]/20 focus:border-[#944A00] transition-all appearance-none cursor-pointer">
-                <option>Anchor Bolts</option>
-                <option>Hex Nuts</option>
-                <option>Thread Bars</option>
-                <option>Other</option>
-              </select>
+              <label className="text-sm font-bold text-[#001f3f] uppercase tracking-wider">Email</label>
+              <input 
+                type="email" 
+                placeholder="Enter Your Email Id" 
+                className="w-full bg-slate-50 border border-slate-200 rounded-lg p-4 outline-none focus:ring-2 focus:ring-[#944A00]/20 focus:border-[#944A00] transition-all"
+              />
+            </div>
+
+            {/* Product Requirement - Changed from Product Interest Select */}
+            <div className="flex flex-col gap-2 md:col-span-2">
+              <label className="text-sm font-bold text-[#001f3f] uppercase tracking-wider">Product Requirement</label>
+              <input 
+                type="text" 
+                placeholder="Enter Your Product Requirement" 
+                className="w-full bg-slate-50 border border-slate-200 rounded-lg p-4 outline-none focus:ring-2 focus:ring-[#944A00]/20 focus:border-[#944A00] transition-all"
+              />
             </div>
 
             {/* Message */}
