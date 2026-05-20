@@ -84,7 +84,7 @@ const EngineeringEdge = () => {
               </h3>
               
               {/* Replaced <p> wrapper with <div> to allow internal HTML structure */}
-              <div className="text-slate-600 leading-relaxed text-[18px] font-medium">
+              <div className="text-slate-600 leading-relaxed text-[18px] font-medium text-justify">
                 {card.content}
               </div>
             </div>
