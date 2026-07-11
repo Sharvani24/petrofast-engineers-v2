@@ -3,7 +3,6 @@ import homebg from '../assets/Home/homebg.png';
 import AboutStory from '../components/About/AboutStory'; 
 import MissionVision from '../components/About/MissionVision'; 
 import ManufacturingProwess from '../components/About/ManufacturingProwess';
-import EngineeringMindset from '../components/About/EngineeringMindset'; // New Import
 
 const About = () => {
   return (
@@ -51,8 +50,6 @@ const About = () => {
       {/* Manufacturing Prowess Section */}
       <ManufacturingProwess /> 
 
-      {/* The Engineering Mindset Section - Added here */}
-      <EngineeringMindset />
     </main>
   );
 };

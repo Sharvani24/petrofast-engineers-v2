@@ -29,7 +29,7 @@ const AboutStory = () => {
           <div className="flex gap-x-16 pt-6">
             <div className="space-y-1.5">
               <span className="text-5xl font-extrabold text-[#8B4513]">
-                25+
+                27+
               </span>
               <p className="text-[16px] uppercase tracking-[0.2em] font-bold text-slate-500">
                 Years of Heritage
